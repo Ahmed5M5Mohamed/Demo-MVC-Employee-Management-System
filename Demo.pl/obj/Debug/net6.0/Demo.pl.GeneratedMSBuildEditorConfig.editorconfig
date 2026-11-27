@@ -1,0 +1,191 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Demo.pl
+build_property.RootNamespace = Demo.pl
+build_property.ProjectDir = D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Demo.pl\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = true
+build_property.MSBuildProjectDirectory = D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Demo.pl
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/CheackYourInbox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDaGVhY2tZb3VySW5ib3guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/ForgetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3JnZXRQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxTaWduSW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Account/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/DepartmentPartialView/CreateEditPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxEZXBhcnRtZW50UGFydGlhbFZpZXdcQ3JlYXRlRWRpdFBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/DepartmentPartialView/DetailsDeletePartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxEZXBhcnRtZW50UGFydGlhbFZpZXdcRGV0YWlsc0RlbGV0ZVBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Department/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/EmployeePartialView/CreateEditPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRW1wbG95ZWVQYXJ0aWFsVmlld1xDcmVhdGVFZGl0UGFydGlhbFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/EmployeePartialView/DetalisEditPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRW1wbG95ZWVQYXJ0aWFsVmlld1xEZXRhbGlzRWRpdFBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Employee/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/AddOrRemoveUsers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxBZGRPclJlbW92ZVVzZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/RolePartialView/CreateEditPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxSb2xlUGFydGlhbFZpZXdcQ3JlYXRlRWRpdFBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Role/RolePartialView/DetalisDeletePartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxSb2xlUGFydGlhbFZpZXdcRGV0YWxpc0RlbGV0ZVBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Shared/_AuthLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BdXRoTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Shared/_ButtonsPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9CdXR0b25zUGFydGlhbFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/UserPartialView/CreateEditPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyUGFydGlhbFZpZXdcQ3JlYXRlRWRpdFBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/User/UserPartialView/DetalisDeletePartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyUGFydGlhbFZpZXdcRGV0YWxpc0RlbGV0ZVBhcnRpYWxWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Back End ( . net) Route Academy/07 MVC/Session (7)/Demo 7 ( MVC )/Demo.pl/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

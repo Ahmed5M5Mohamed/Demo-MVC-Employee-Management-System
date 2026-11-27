@@ -1,0 +1,15 @@
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\bin\Debug\net6.0\Drmo.BLL.deps.json
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\bin\Debug\net6.0\Drmo.BLL.dll
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\bin\Debug\net6.0\Drmo.BLL.pdb
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\bin\Debug\net6.0\Demo.DAL.dll
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\bin\Debug\net6.0\Demo.DAL.pdb
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.csproj.AssemblyReference.cache
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.AssemblyInfoInputs.cache
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.AssemblyInfo.cs
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.csproj.CoreCompileInputs.cache
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.csproj.Up2Date
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.dll
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\refint\Drmo.BLL.dll
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\Drmo.BLL.pdb
+D:\Back End ( . net) Route Academy\07 MVC\Session (7)\Demo 7 ( MVC )\Drmo.BLL\obj\Debug\net6.0\ref\Drmo.BLL.dll

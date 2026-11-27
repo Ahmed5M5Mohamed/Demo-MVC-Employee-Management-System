@@ -1,0 +1,201 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\457c5214-d9d7-4f63-91ad-d0a5c43e309011228.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\457c5214-d9d7-4f63-91ad-d0a5c43e309011228.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\458e1295-80e5-4c29-9abd-60415ee09a291112.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\458e1295-80e5-4c29-9abd-60415ee09a291112.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\5a68a42b-85c9-4e16-9557-f2298151d68b1100.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\5a68a42b-85c9-4e16-9557-f2298151d68b1100.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\63999697-f751-46bc-b686-6136ae7df93e1115.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\63999697-f751-46bc-b686-6136ae7df93e1115.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\7e5db043-b27e-4ac3-899f-170928b4df8011.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\7e5db043-b27e-4ac3-899f-170928b4df8011.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\9801bd49-97e1-4c01-9dc5-482778bc084013.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\9801bd49-97e1-4c01-9dc5-482778bc084013.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\da461038-34e6-4d5b-8d7f-bbcf80b2bb9b34.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\da461038-34e6-4d5b-8d7f-bbcf80b2bb9b34.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\Files\\Images\\e9e75967-4987-40de-b907-d2a7e9503c2753.jpg",
+      "PackagePath": "staticwebassets\\Files\\Images\\e9e75967-4987-40de-b907-d2a7e9503c2753.jpg"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\css\\AuthStyle.css",
+      "PackagePath": "staticwebassets\\css\\AuthStyle.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Back End ( . net) Route Academy\\07 MVC\\Session (7)\\Demo 7 ( MVC )\\Demo.pl\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.Demo.pl.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.Demo.pl.props",
+      "PackagePath": "build\\Demo.pl.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.Demo.pl.props",
+      "PackagePath": "buildMultiTargeting\\Demo.pl.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.Demo.pl.props",
+      "PackagePath": "buildTransitive\\Demo.pl.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
